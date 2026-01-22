@@ -1,4 +1,5 @@
 export const dynamic = 'force-dynamic';
+export const runtime = 'edge';
 // This page demonstrates ISR with 60-second revalidation
 export const revalidate = 60; // Revalidate every 60 seconds
 
